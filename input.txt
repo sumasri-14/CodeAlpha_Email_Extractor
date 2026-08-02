@@ -1,0 +1,22 @@
+Hello,
+
+Welcome to our company.
+
+For support, contact:
+support@example.com
+
+Sales Team:
+sales@company.com
+
+HR:
+hr@company.org
+
+Personal Contact:
+john.doe123@gmail.com
+
+Admin:
+admin@test.net
+
+You can also write to info@mywebsite.in for more information.
+
+Thank you!

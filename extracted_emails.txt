@@ -1,0 +1,6 @@
+support@example.com
+sales@company.com
+hr@company.org
+john.doe123@gmail.com
+admin@test.net
+info@mywebsite.in
